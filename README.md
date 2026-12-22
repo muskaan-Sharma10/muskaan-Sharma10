@@ -1,15 +1,7 @@
-<!-- 🌸 Gradient Header -->
-<!-- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9ec4,100:a18cd1&height=200&section=header&text=Muskaan%20Sharma&fontSize=42&fontColor=ffffff&animation=fadeIn" />
-</p> -->
 <!-- ✨ Animated Typing Header -->
-<!-- <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=3000&pause=1000&color=FF9EC4&center=true&vCenter=true&width=750&lines=Hi!+I'm+Muskaan+Sharma;Full+Stack+Developer;MERN+%7C+Cloud+%7C+Real-Time+Systems" />
-</p> -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=750&lines=Hi!+I'm+Muskaan+Sharma;Full+Stack+Developer;MERN+%7C+Cloud+%7C+Real-Time+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=3000&pause=1000&color=FF10F0&center=true&vCenter=true&width=900&lines=Hi%21+I%27m+Muskaan+Sharma;AI+Project+Manager;At+Bambinos.live;Automation+%7C+Project+Management;Python+Scripting+%7C+LLMs+%7C+Agentic+AI" alt="Typing SVG" />
 </p>
-
 <!-- 👀 Visitor Counter -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=muskaan-Sharma10&label=Profile%20Views&color=dda0dd&style=flat" />
